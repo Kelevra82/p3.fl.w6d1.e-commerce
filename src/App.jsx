@@ -3,6 +3,7 @@ import "./App.css";
 import { Navbar } from "./components/Navbar";
 import { Home } from "./pages/Home";
 import { Products } from "./pages/Products";
+import { Checkout } from "./pages/Checkout";
 
 function App() {
   return (
@@ -17,6 +18,10 @@ function App() {
           <Route
             path="/products"
             element={<Products />}
+          />
+          <Route
+            path="/checkout"
+            element={<Checkout />}
           />
         </Routes>
       </BrowserRouter>
