@@ -9,8 +9,9 @@ export const Home = () => {
         </h2>
 
         <p className="text-stone-500 text-lg font-light">
-          Welcome to Aura. We curate sustainably sourced, minimalist home decor
-          designed to bring a sense of calm and intentionality to your space.
+          Welcome to Aura. We curate sustainably sourced, minimalist electronic
+          decor designed to bring a sense of calm and intentionality to your
+          space.
         </p>
       </main>
     </>
