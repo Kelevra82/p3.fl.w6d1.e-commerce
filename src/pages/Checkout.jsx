@@ -22,7 +22,7 @@ export const Checkout = () => {
             </div>
 
             <div>
-              <label className="block text-xs uppercase tracking-widest text-stone-500 mb-2">
+              <label className="block text-xs uppercase  text-stone-500 mb-2">
                 Card Number
               </label>
               <input
@@ -34,7 +34,7 @@ export const Checkout = () => {
 
             <div className="flex gap-4">
               <div className="flex-1">
-                <label className="block text-xs uppercase tracking-widest text-stone-500 mb-2">
+                <label className="block text-xs uppercase  text-stone-500 mb-2">
                   Expiration
                 </label>
                 <input
@@ -44,7 +44,7 @@ export const Checkout = () => {
                 />
               </div>
               <div className="flex-1">
-                <label className="block text-xs uppercase tracking-widest text-stone-500 mb-2">
+                <label className="block text-xs uppercase text-stone-500 mb-2">
                   CVV
                 </label>
                 <input
